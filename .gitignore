@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+output/
+# never commit real company data
+private/
+*.xlsx
