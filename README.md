@@ -2,6 +2,8 @@
 
 A small Python tool that shows which vehicles in a fleet make money and which lose it.
 
+Live demo with sample data: https://marco00maged.github.io/fleet-cost-tracker/
+
 I manage daily operations for a transport fleet, and the question that matters every month is the same: what did each vehicle earn after fuel, maintenance, driver salary and tolls? This tool answers it from two CSV files.
 
 **All data in this repository is made up.** It does not describe any real company.
