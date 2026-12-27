@@ -6,6 +6,8 @@ I manage daily operations for a transport fleet, and the question that matters e
 
 **All data in this repository is made up.** It does not describe any real company.
 
+There are two versions with the same calculations. The Python script reports on the whole file. The web page, index.html, needs nothing installed: open it in a browser, choose your two CSV files, and view all months or a single month. The files are read inside the browser and are not uploaded anywhere.
+
 Result on the sample data (three months):
 
 | Vehicle | Profit (EGP) | Margin | Cost per km | Empty km |
